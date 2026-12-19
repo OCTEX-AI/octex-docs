@@ -1,0 +1,39 @@
+case,decision,first_order,eligible_orders,pairs,held_units,eligible_units,bonus_units,confiscated_units
+service without work connection,ok,eligible,1,0,1,1,0,0
+matching binding,ok,eligible,1,1,1,1,0,0
+work alone,service unavailable,held,0,0,2,0,0,0
+replayed service,service closed,eligible,1,0,1,1,0,0
+replayed work,duplicate pairing,eligible,1,1,1,1,0,0
+second job claims the same work,duplicate work,eligible,2,1,0,2,0,0
+wrong signed order,wrong order,held,0,0,2,0,0,0
+late complete stream,late delivery,disputed,0,0,2,0,0,0
+cross-job receipt,receipt mismatch,disputed,0,0,2,0,0,0
+worker impersonates gateway,octex-lab-0.14/receipt signature,disputed,0,0,2,0,0,0
+last chunk withheld,incomplete stream,disputed,0,0,2,0,0,0
+reordered chunks,stream mismatch,disputed,0,0,2,0,0,0
+repeated chunk,stream mismatch,disputed,0,0,2,0,0,0
+spliced other order,stream mismatch,disputed,0,0,2,0,0,0
+signed wrong label,stream mismatch,disputed,0,0,2,0,0,0
+seeded change outside 32 sampled rows,matrix mismatch,disputed,0,0,2,0,0,0
+seeded random sums with published labels,matrix mismatch,disputed,0,0,2,0,0,0
+appeal pending,ok,appeal open,0,0,2,0,0,0
+appeal restores missing bytes,ok,eligible,1,0,1,1,0,0
+appeal changes receipt,changed receipt,appeal open,0,0,2,0,0,0
+cross-job work same matrix,wrong order,eligible,1,0,1,1,0,0
+withheld work,octex-lab-0.14/work signature,eligible,1,0,1,1,0,0
+forged worker signature,octex-lab-0.14/work signature,eligible,1,0,1,1,0,0
+re-signed wrong challenge,wrong challenge,eligible,1,0,1,1,0,0
+re-signed wrong work_digest,wrong work_digest,eligible,1,0,1,1,0,0
+re-signed wrong tip,wrong tip,eligible,1,0,1,1,0,0
+re-signed wrong order,wrong order,eligible,1,0,1,1,0,0
+re-signed wrong worker,wrong worker,eligible,1,0,1,1,0,0
+re-signed wrong job,wrong job,eligible,1,0,1,1,0,0
+re-signed wrong input,wrong input,eligible,1,0,1,1,0,0
+re-signed wrong model,wrong model,eligible,1,0,1,1,0,0
+re-signed wrong matrix,wrong matrix,eligible,1,0,1,1,0,0
+re-signed wrong answer,wrong answer,eligible,1,0,1,1,0,0
+re-signed wrong root,wrong root,eligible,1,0,1,1,0,0
+re-signed wrong receipt,wrong receipt,eligible,1,0,1,1,0,0
+fresh service computation indistinguishable,ok,eligible,1,1,1,1,0,0
+worker forges verdict,octex-lab-0.14/verdict signature,held,0,0,2,0,0,0
+verdict replay after nonce change,verdict replay,held,0,0,2,0,0,0

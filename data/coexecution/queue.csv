@@ -1,0 +1,11 @@
+simulated_metric,count
+burst_responses_before_proof_release,5
+fee_eligible,11
+proof_closed,1
+proof_expired,1
+proof_failed,1
+proof_full,3
+proof_ready,3
+proof_shutdown,2
+proof_stale,2
+responses,12

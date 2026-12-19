@@ -1,0 +1,5 @@
+path,changed_sums,changed_tile_hashes
+duplicate_unmodified,0,0
+shared,1,1
+service_only,1,0
+work_only,0,1
