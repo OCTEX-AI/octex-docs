@@ -18,7 +18,7 @@ def rows(name):
 
 def main():
     records = (root / 'SHA256SUMS').read_text().splitlines()
-    files = {str(p.relative_to(root)) for sub in ['data']
+    files = {p.relative_to(root).as_posix() for sub in ['data']
              for p in (root / sub).rglob('*') if p.is_file()}
     for record in records:
         digest, name = record.split('  ', 1)
